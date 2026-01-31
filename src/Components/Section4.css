@@ -4,4 +4,23 @@
     color: #28514F;
     background-color: white;
     border-radius: 50px;
+    border: none;
+}
+.section4{
+    width: 1440px;
+    margin-left: 40px;
+    height:997px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #28514F;
+    color: white;
+    gap: 30px;
+}
+.div h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }

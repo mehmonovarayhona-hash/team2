@@ -1,0 +1,92 @@
+.harbor-banner {
+  width: 100%;
+  max-width: 1200px;
+  background-color: #FCEECB;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  margin-top: 100px;
+  height: 480px;
+  overflow: hidden;
+  position: relative;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+.left-content {
+  flex: 1;
+  z-index: 2;
+  padding-right: 20px;
+}
+.harbor-banner h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 3.5rem;
+  color: #33312E;
+  line-height: 1.1;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+.buttons-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.store-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+  gap: 10px;
+}
+.store-btn:active {
+  transform: scale(0.98);
+}
+.btn-app-store {
+  background-color: #284B48; 
+}
+.play-store-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.btn-play-store {
+  background-color: #A8AAB1;
+  color: #EFEFEF;
+  cursor: default;
+}
+@media (max-width: 900px) {
+  .harbor-banner {
+      flex-direction: column;
+      height: auto;
+      padding: 60px 20px;
+      text-align: center;
+  }
+  .left-content { 
+      padding-right: 0; 
+      margin-bottom: 50px; 
+  }
+  .harbor-banner h1 { 
+      font-size: 2.5rem; 
+      margin: 0 auto 30px auto; 
+  }
+  .buttons-wrapper { 
+      justify-content: center; 
+  }
+  .blob-bg { 
+      width: 320px; 
+      height: 320px; 
+      right: auto; 
+  }
+  .phone-mockup {
+      bottom: -10px;
+  }
+}
